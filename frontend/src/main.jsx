@@ -581,7 +581,7 @@ function Organizer() {
 }
 function Scroll() {
   const loc = useLocation();
-  useEffect(() => window.scrollTo(0, 0), [loc.pathname]);
+  useEffect(() => { window.scrollTo(0, 0); }, [loc.pathname]);
   return null;
 }
 function App() {
